@@ -1,0 +1,14 @@
+{
+  "name": "douyin-demo-node",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Douyin OAuth demo for exporting authorized account video titles",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "localtunnel": "^2.0.2"
+  }
+}
